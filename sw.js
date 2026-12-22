@@ -3,7 +3,7 @@
   It never touches your data (that is in localStorage, separate from these files).
   When the app is updated, change VERSION below; the phone then downloads the new files.
 */
-var VERSION = 'skin-planner-1.1.3';
+var VERSION = 'skin-planner-1.1.4';
 var FILES = ['./', 'index.html', 'styles.css', 'research-data.js', 'data.js', 'engine.js', 'storage.js', 'app.js',
   'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
